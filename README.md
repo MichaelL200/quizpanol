@@ -15,6 +15,7 @@ Prosta aplikacja webowa do nauki gramatyki języka hiszpańskiego. Powstała z m
 6. **Pretérito Imperfecto** – budowa i użycie czasu przeszłego niedokonanego.
 7. **Futuro Imperfecto** – budowa i użycie czasu przyszłego prostego.
 8. **Imperativo** – tryb rozkazujący i jego formy.
+9. **Presente de subjuntivo** – odmiana regularna i nieregularna oraz zastosowanie trybu łączącego.
 
 Każda lekcja składa się z części teoretycznej i quizu sprawdzającego wiedzę.
 
